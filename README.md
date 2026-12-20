@@ -27,4 +27,4 @@ Development and testing have focused on stable device identities, recovery after
 
 ## Project status
 
-Desktop and mobile prototypes have been developed. The public download endpoint is currently unavailable.
+Desktop and mobile prototypes have been developed. The [live website](https://portal.193.124.35.77.sslip.io/) includes an [interactive visual demonstration](https://portal.193.124.35.77.sslip.io/warp-demo.html) of the transfer flow. Application downloads are currently unavailable.
